@@ -1,0 +1,46 @@
+{
+    "id": "BasicCar.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "Coupe (BasicCar): Visual",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.6200000047683716,
+                0.05000000074505806,
+                0.05999999865889549,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "id": "gt-cup-2026-street-regulation",
+    "version": 1,
+    "status": "Published",
+    "kind": "Regulation",
+    "title": "GT Cup 2026, Street class: technical regulation",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "GT",
+        "Sedan"
+    ],
+    "values": [],
+    "rules": [
+        {
+            "path": "mass",
+            "kind": "BallastToMinimum",
+            "min": 1500,
+            "max": 0.0,
+            "unit": "kg",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. S3: minimum mass with driver (fuel not modelled: included). Ballast to reach it."
+        },
+        {
+            "path": "compound",
+            "kind": "Allowed",
+            "min": 0.0,
+            "max": 0.0,
+            "unit": "",
+            "allowed": [
+                "Performance"
+            ],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. S8: control road tire."
+        },
+        {
+            "path": "brakes.frontBias",
+            "kind": "Range",
+            "min": 0.6,
+            "max": 0.8,
+            "unit": "",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. S7: brake balance 60–80 % front."
+        }
+    ],
+    "setupAdjustable": [
+        "brakes.frontBias"
+    ]
+}

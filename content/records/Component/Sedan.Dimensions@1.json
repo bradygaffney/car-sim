@@ -1,0 +1,76 @@
+{
+    "id": "Sedan.Dimensions",
+    "kind": "Dimensions",
+    "version": 1,
+    "status": "Published",
+    "title": "Sedan (AWD turbo): Dimensions",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "wheelbase",
+            "number": 2.6500000953674316,
+            "numbers": [],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "frontTrack",
+            "number": 1.559999942779541,
+            "numbers": [],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "rearTrack",
+            "number": 1.559999942779541,
+            "numbers": [],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "mountHeight",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "wheelRadius",
+            "number": 0.33000001311302185,
+            "numbers": [],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

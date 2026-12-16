@@ -1,0 +1,11 @@
+{
+    "id": "carsim-gt-cup-2026-rules",
+    "title": "Car Sim GT Cup 2026: sporting and technical regulations (fictional)",
+    "publisher": "Car Sim project",
+    "date": "2026-12-15",
+    "kind": "Regulation",
+    "link": "",
+    "fileHash": "",
+    "licence": "Project-owned original work",
+    "notes": "A fictional championship written for this project to exercise the configuration layers (Phase 13). It is not the regulation of any real series. Values in its layers are Verified against this document because the document defines them."
+}

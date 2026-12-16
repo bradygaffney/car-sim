@@ -1,0 +1,77 @@
+{
+    "id": "GT",
+    "version": 1,
+    "status": "Published",
+    "displayName": "GT (RWD V8)",
+    "description": "Front-engine, rear-drive V8 GT. 1520 kg, 52% front, 5.0 L V8, 460 N*m, 6-speed dual-clutch, clutch LSD, performance tires.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "GT",
+    "generation": "Mk1",
+    "variant": "5.0 V8 RWD dual-clutch",
+    "modelYears": "",
+    "vehicleClass": "Road car",
+    "ancestor": "",
+    "notes": "",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "GT.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "GT.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "GT.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "GT.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "GT.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "GT.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "GT.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "GT.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "GT.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "GT.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "GT.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "GT.Assists",
+            "version": 1
+        }
+    ]
+}

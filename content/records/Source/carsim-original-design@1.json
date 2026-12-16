@@ -1,0 +1,11 @@
+{
+    "id": "carsim-original-design",
+    "title": "Car Sim original vehicle designs (VehicleCatalog, Phases 9-10)",
+    "publisher": "Car Sim project",
+    "date": "2026-12-15",
+    "kind": "OriginalDesign",
+    "link": "",
+    "fileHash": "",
+    "licence": "Project-owned original work",
+    "notes": "Fictional vehicles. Values were chosen to be plausible for each class and checked by the automated tests (TESTING.md). They are not the data of any real vehicle."
+}

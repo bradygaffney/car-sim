@@ -1,0 +1,64 @@
+{
+    "id": "carsim-gt-cup-2026",
+    "version": 1,
+    "status": "Published",
+    "championship": "carsim-gt-cup",
+    "year": 2026,
+    "notes": "Fictional season (original design).",
+    "classes": [
+        {
+            "id": "pro",
+            "name": "Pro",
+            "regulation": "gt-cup-2026-pro-regulation",
+            "entries": [
+                {
+                    "vehicle": "RaceGT",
+                    "vehicleLayers": [],
+                    "bop": "gt-cup-2026-pro-bop-racegt"
+                }
+            ]
+        },
+        {
+            "id": "street",
+            "name": "Street",
+            "regulation": "gt-cup-2026-street-regulation",
+            "entries": [
+                {
+                    "vehicle": "GT",
+                    "vehicleLayers": [],
+                    "bop": ""
+                },
+                {
+                    "vehicle": "Sedan",
+                    "vehicleLayers": [],
+                    "bop": "gt-cup-2026-street-bop-sedan"
+                }
+            ]
+        }
+    ],
+    "events": [
+        {
+            "id": "r1",
+            "name": "Round 1: Test Track sprint",
+            "track": "TestTrack",
+            "layers": [
+                "gt-cup-2026-r1-sprint-fuel"
+            ],
+            "bop": []
+        },
+        {
+            "id": "r2",
+            "name": "Round 2: Test Track endurance",
+            "track": "TestTrack",
+            "layers": [
+                "gt-cup-2026-r2-endurance-fuel"
+            ],
+            "bop": [
+                {
+                    "vehicle": "RaceGT",
+                    "bop": "gt-cup-2026-r2-bop-racegt"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "id": "gt-cup-2026-street-bop-sedan",
+    "version": 1,
+    "status": "Published",
+    "kind": "BalanceOfPerformance",
+    "title": "GT Cup 2026, Street class: season BoP for Sedan",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "Sedan"
+    ],
+    "values": [
+        {
+            "path": "ballastMass",
+            "number": 15,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "BalanceOfPerformance",
+            "notes": "BoP bulletin 1: 15 kg BoP ballast."
+        }
+    ],
+    "rules": [],
+    "setupAdjustable": []
+}

@@ -1,0 +1,63 @@
+{
+    "id": "Sedan.Steering",
+    "kind": "Steering",
+    "version": 1,
+    "status": "Published",
+    "title": "Sedan (AWD turbo): Steering",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "steering.steeringRatio",
+            "number": 14.5,
+            "numbers": [],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "steering.maxSteeringWheelAngle",
+            "number": 450.0,
+            "numbers": [],
+            "text": "",
+            "unit": "deg",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "steering.steeringWheelRate",
+            "number": 1200.0,
+            "numbers": [],
+            "text": "",
+            "unit": "deg/s",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "steering.ackermann",
+            "number": 1.0,
+            "numbers": [],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

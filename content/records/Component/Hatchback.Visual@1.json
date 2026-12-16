@@ -1,0 +1,46 @@
+{
+    "id": "Hatchback.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "Hatchback (FWD): Visual",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.11999999731779099,
+                0.3199999928474426,
+                0.6200000047683716,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                0.882352888584137,
+                1.0499999523162842,
+                0.9444444179534912
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

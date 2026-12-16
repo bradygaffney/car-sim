@@ -1,0 +1,163 @@
+{
+    "id": "gt-cup-2026-pro-regulation",
+    "version": 1,
+    "status": "Published",
+    "kind": "Regulation",
+    "title": "GT Cup 2026, Pro class: technical regulation",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "RaceGT"
+    ],
+    "values": [
+        {
+            "path": "fuel.tankCapacity",
+            "number": 100,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "Regulation",
+            "notes": "Art. 5: homologated safety cell, 100 L."
+        }
+    ],
+    "rules": [
+        {
+            "path": "mass",
+            "kind": "BallastToMinimum",
+            "min": 1300,
+            "max": 0.0,
+            "unit": "kg",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 3: minimum mass with driver, without fuel. Ballast to reach it."
+        },
+        {
+            "path": "compound",
+            "kind": "Allowed",
+            "min": 0.0,
+            "max": 0.0,
+            "unit": "",
+            "allowed": [
+                "RaceSlick",
+                "RaceWet"
+            ],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 8: control slicks and wets only."
+        },
+        {
+            "path": "fuel.startFuel",
+            "kind": "Max",
+            "min": 0.0,
+            "max": 100,
+            "unit": "L",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 5: fuel limited by the tank."
+        },
+        {
+            "path": "drivetrain.engine.restrictorDiameter",
+            "kind": "Range",
+            "min": 30,
+            "max": 36,
+            "unit": "mm",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 4: restrictor 30–36 mm, set by BoP."
+        },
+        {
+            "path": "aero.wingAngle",
+            "kind": "Range",
+            "min": 0,
+            "max": 12,
+            "unit": "deg",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 6: rear wing 0–12°."
+        },
+        {
+            "path": "brakes.frontBias",
+            "kind": "Range",
+            "min": 0.55,
+            "max": 0.72,
+            "unit": "",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 7: brake balance 55–72 % front."
+        },
+        {
+            "path": "tirePressureFront",
+            "kind": "Range",
+            "min": 1.2,
+            "max": 1.9,
+            "unit": "bar",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 8: cold pressure 1.2–1.9 bar."
+        },
+        {
+            "path": "tirePressureRear",
+            "kind": "Range",
+            "min": 1.2,
+            "max": 1.9,
+            "unit": "bar",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": ""
+        },
+        {
+            "path": "front.springStiffness",
+            "kind": "Range",
+            "min": 80,
+            "max": 160,
+            "unit": "kN/m",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 9: springs 80–160 kN/m."
+        },
+        {
+            "path": "rear.springStiffness",
+            "kind": "Range",
+            "min": 80,
+            "max": 160,
+            "unit": "kN/m",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": ""
+        },
+        {
+            "path": "front.antiRollStiffness",
+            "kind": "Range",
+            "min": 20,
+            "max": 90,
+            "unit": "kN/m",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": "Art. 9: anti-roll bars 20–90 kN/m at the wheel."
+        },
+        {
+            "path": "rear.antiRollStiffness",
+            "kind": "Range",
+            "min": 20,
+            "max": 90,
+            "unit": "kN/m",
+            "allowed": [],
+            "source": "carsim-gt-cup-2026-rules",
+            "notes": ""
+        }
+    ],
+    "setupAdjustable": [
+        "aero.wingAngle",
+        "brakes.frontBias",
+        "tirePressureFront",
+        "tirePressureRear",
+        "front.springStiffness",
+        "rear.springStiffness",
+        "front.antiRollStiffness",
+        "rear.antiRollStiffness",
+        "fuel.startFuel"
+    ]
+}

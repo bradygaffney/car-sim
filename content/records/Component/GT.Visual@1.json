@@ -1,0 +1,46 @@
+{
+    "id": "GT.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "GT (RWD V8): Visual",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.07999999821186066,
+                0.30000001192092896,
+                0.1599999964237213,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                0.9529411792755127,
+                0.949999988079071,
+                1.0074074268341064
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

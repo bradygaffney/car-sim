@@ -1,0 +1,77 @@
+{
+    "id": "Hatchback",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Hatchback (FWD)",
+    "description": "Light front-drive hatch. 1100 kg, 61% front, 1.6 L four, 160 N*m, 5-speed, open diff, eco tires.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Hatchback",
+    "generation": "Mk1",
+    "variant": "1.6 FWD manual",
+    "modelYears": "",
+    "vehicleClass": "Road car",
+    "ancestor": "",
+    "notes": "",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "Hatchback.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "Hatchback.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "Hatchback.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "Hatchback.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "Hatchback.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "Hatchback.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "Hatchback.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "Hatchback.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "Hatchback.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "Hatchback.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "Hatchback.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "Hatchback.Assists",
+            "version": 1
+        }
+    ]
+}

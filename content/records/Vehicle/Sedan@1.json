@@ -1,0 +1,77 @@
+{
+    "id": "Sedan",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Sedan (AWD turbo)",
+    "description": "All-wheel-drive turbo sedan. 1480 kg, 57% front, 2.0 L turbo four, 360 N*m, 6-speed automatic, 40/60 open centre diff with viscous coupling, clutch LSDs, performance tires.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Sedan",
+    "generation": "Mk1",
+    "variant": "2.0 turbo AWD automatic",
+    "modelYears": "",
+    "vehicleClass": "Road car",
+    "ancestor": "",
+    "notes": "",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "Sedan.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "Sedan.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "Sedan.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "Sedan.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "Sedan.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "Sedan.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "Sedan.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "Sedan.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "Sedan.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "Sedan.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "Sedan.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "Sedan.Assists",
+            "version": 1
+        }
+    ]
+}

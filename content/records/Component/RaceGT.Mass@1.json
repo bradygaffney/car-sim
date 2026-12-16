@@ -1,0 +1,144 @@
+{
+    "id": "RaceGT.Mass",
+    "kind": "Mass",
+    "version": 1,
+    "status": "Published",
+    "title": "Race GT (V8 RWD, slicks): Mass",
+    "method": "Original design. Dry mass for a GT racing class; centre of mass z = wheelbase x (front share - 0.5) for 46% front; inertia scaled from the road GT by mass. Fuel tank ahead of the rear axle.",
+    "notes": "",
+    "values": [
+        {
+            "path": "mass",
+            "number": 1250.0,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "centerOfMass",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                -0.07000000029802322,
+                -0.1080000028014183
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "inertiaTensor",
+            "number": 0.0,
+            "numbers": [
+                1900.0,
+                2110.0,
+                430.0
+            ],
+            "text": "",
+            "unit": "kg·m²",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "fuel.tankCapacity",
+            "number": 120.0,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "fuel.startFuel",
+            "number": 60.0,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "fuel.density",
+            "number": 0.7450000047683716,
+            "numbers": [],
+            "text": "",
+            "unit": "kg/L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "fuel.tankPosition",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                -0.15000000596046448,
+                -0.44999998807907104
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "ballastMass",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "ballastPosition",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

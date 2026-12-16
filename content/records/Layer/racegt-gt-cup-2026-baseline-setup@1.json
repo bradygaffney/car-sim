@@ -1,0 +1,68 @@
+{
+    "id": "racegt-gt-cup-2026-baseline-setup",
+    "version": 1,
+    "status": "Published",
+    "kind": "Setup",
+    "title": "RaceGT baseline setup for the GT Cup 2026",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "RaceGT"
+    ],
+    "values": [
+        {
+            "path": "aero.wingAngle",
+            "number": 8,
+            "numbers": [],
+            "text": "",
+            "unit": "deg",
+            "source": "carsim-racegt-setup-sheet",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "TeamSetup",
+            "notes": "Team baseline: more wing for the Test Track."
+        },
+        {
+            "path": "brakes.frontBias",
+            "number": 62,
+            "numbers": [],
+            "text": "",
+            "unit": "%",
+            "source": "carsim-racegt-setup-sheet",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "TeamSetup",
+            "notes": "Team baseline."
+        },
+        {
+            "path": "tirePressureFront",
+            "number": 1.5,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-racegt-setup-sheet",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "TeamSetup",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureRear",
+            "number": 1.5,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-racegt-setup-sheet",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "TeamSetup",
+            "notes": ""
+        }
+    ],
+    "rules": [],
+    "setupAdjustable": []
+}

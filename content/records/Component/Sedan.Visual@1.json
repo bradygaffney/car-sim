@@ -1,0 +1,46 @@
+{
+    "id": "Sedan.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "Sedan (AWD turbo): Visual",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.550000011920929,
+                0.5699999928474426,
+                0.6000000238418579,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                0.9176470041275024,
+                1.0299999713897705,
+                0.9814814925193787
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

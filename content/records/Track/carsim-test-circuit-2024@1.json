@@ -1,0 +1,363 @@
+{
+    "id": "carsim-test-circuit-2024",
+    "version": 1,
+    "status": "Published",
+    "circuit": "carsim-test-circuit",
+    "name": "Car Sim Test Circuit",
+    "layoutName": "Original",
+    "yearFrom": 2024,
+    "yearTo": 2025,
+    "ancestor": "",
+    "notes": "The Phase 8 circuit (TrackLayout.Default), migrated exactly. Sectors and corner names added in Phase 14 (data only: they do not change the geometry).",
+    "provenance": {
+        "source": "carsim-original-track-design",
+        "sourceDate": "2026-12-15",
+        "confidence": "Estimated",
+        "origin": "OriginalDesign",
+        "method": "Original design (Phase 8, TrackLayout.Default); geometry checked by the Phase 8 tests (K1-K3)."
+    },
+    "lengthUnit": "m",
+    "angleUnit": "deg",
+    "speedUnit": "km/h",
+    "points": [
+        {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -150.0,
+            "halfWidth": 7.0,
+            "bank": 0.0
+        },
+        {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "halfWidth": 7.0,
+            "bank": 0.0
+        },
+        {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 150.0,
+            "halfWidth": 7.0,
+            "bank": 0.0
+        },
+        {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 240.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 14.600000381469727,
+            "y": 0.0,
+            "z": 275.3999938964844,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 50.0,
+            "y": 0.0,
+            "z": 290.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 85.4000015258789,
+            "y": 0.0,
+            "z": 275.3999938964844,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 100.0,
+            "y": 0.0,
+            "z": 240.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 102.0,
+            "y": 0.0,
+            "z": 170.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 118.0,
+            "y": 0.30000001192092896,
+            "z": 110.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 100.0,
+            "y": 0.800000011920929,
+            "z": 55.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 118.0,
+            "y": 1.5,
+            "z": 0.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 125.0,
+            "y": 2.5,
+            "z": -50.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 165.0,
+            "y": 6.0,
+            "z": -85.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 225.0,
+            "y": 10.0,
+            "z": -95.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 280.0,
+            "y": 12.0,
+            "z": -85.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 330.0,
+            "y": 10.0,
+            "z": -105.0,
+            "halfWidth": 5.5,
+            "bank": 3.0
+        },
+        {
+            "x": 355.0,
+            "y": 6.0,
+            "z": -160.0,
+            "halfWidth": 5.5,
+            "bank": 4.0
+        },
+        {
+            "x": 340.0,
+            "y": 3.0,
+            "z": -220.0,
+            "halfWidth": 5.5,
+            "bank": 3.0
+        },
+        {
+            "x": 295.0,
+            "y": 1.0,
+            "z": -255.0,
+            "halfWidth": 5.5,
+            "bank": 0.0
+        },
+        {
+            "x": 230.0,
+            "y": 0.0,
+            "z": -270.0,
+            "halfWidth": 6.0,
+            "bank": 0.0
+        },
+        {
+            "x": 140.0,
+            "y": 0.0,
+            "z": -270.0,
+            "halfWidth": 6.0,
+            "bank": 0.0
+        },
+        {
+            "x": 70.0,
+            "y": 0.0,
+            "z": -270.0,
+            "halfWidth": 6.0,
+            "bank": 0.0
+        },
+        {
+            "x": 30.0,
+            "y": 0.0,
+            "z": -255.0,
+            "halfWidth": 6.0,
+            "bank": 0.0
+        },
+        {
+            "x": 5.0,
+            "y": 0.0,
+            "z": -215.0,
+            "halfWidth": 7.0,
+            "bank": 0.0
+        }
+    ],
+    "startU": 1.0,
+    "vergeWidth": 12.0,
+    "embankmentWidth": 15.0,
+    "curbWidth": 1.2000000476837158,
+    "curbHeight": 0.03999999910593033,
+    "roadZones": [
+        {
+            "u0": 0.75,
+            "u1": 1.25,
+            "surface": "Concrete",
+            "side": "Both"
+        },
+        {
+            "u0": 20.25,
+            "u1": 20.899999618530273,
+            "surface": "WetAsphalt",
+            "side": "Both"
+        }
+    ],
+    "runoff": [
+        {
+            "u0": 3.299999952316284,
+            "u1": 7.199999809265137,
+            "surface": "Gravel",
+            "side": "Left"
+        },
+        {
+            "u0": 22.399999618530273,
+            "u1": 23.899999618530273,
+            "surface": "Gravel",
+            "side": "Left"
+        }
+    ],
+    "curbs": [
+        {
+            "u0": 4.300000190734863,
+            "u1": 6.699999809265137,
+            "surface": "Curb",
+            "side": "Right"
+        },
+        {
+            "u0": 6.599999904632568,
+            "u1": 7.400000095367432,
+            "surface": "Curb",
+            "side": "Left"
+        },
+        {
+            "u0": 8.75,
+            "u1": 9.25,
+            "surface": "Curb",
+            "side": "Right"
+        },
+        {
+            "u0": 9.75,
+            "u1": 10.25,
+            "surface": "Curb",
+            "side": "Left"
+        },
+        {
+            "u0": 12.600000381469727,
+            "u1": 13.300000190734863,
+            "surface": "Curb",
+            "side": "Left"
+        },
+        {
+            "u0": 22.799999237060547,
+            "u1": 23.799999237060547,
+            "surface": "Curb",
+            "side": "Right"
+        }
+    ],
+    "ripples": [
+        {
+            "u0": 21.100000381469727,
+            "u1": 21.700000762939453,
+            "amplitude": 0.02500000037252903,
+            "wavelength": 7.0
+        }
+    ],
+    "sectors": [
+        {
+            "name": "S1",
+            "u": 1.0
+        },
+        {
+            "name": "S2",
+            "u": 8.0
+        },
+        {
+            "name": "S3",
+            "u": 15.0
+        }
+    ],
+    "corners": [
+        {
+            "number": 1,
+            "name": "Hairpin",
+            "u0": 2.7,
+            "apex": 5.0,
+            "u1": 7.3,
+            "direction": "Right"
+        },
+        {
+            "number": 2,
+            "name": "Esses entry",
+            "u0": 8.6,
+            "apex": 9.0,
+            "u1": 9.4,
+            "direction": "Right"
+        },
+        {
+            "number": 3,
+            "name": "Esses middle",
+            "u0": 9.6,
+            "apex": 10.0,
+            "u1": 10.4,
+            "direction": "Left"
+        },
+        {
+            "number": 4,
+            "name": "Esses exit",
+            "u0": 10.6,
+            "apex": 11.0,
+            "u1": 11.4,
+            "direction": "Right"
+        },
+        {
+            "number": 5,
+            "name": "Climb",
+            "u0": 12.3,
+            "apex": 12.8,
+            "u1": 13.6,
+            "direction": "Left"
+        },
+        {
+            "number": 6,
+            "name": "Banked sweeper",
+            "u0": 15.6,
+            "apex": 17.0,
+            "u1": 19.4,
+            "direction": "Right"
+        },
+        {
+            "number": 7,
+            "name": "Final corner",
+            "u0": 22.6,
+            "apex": 23.5,
+            "u1": 24.6,
+            "direction": "Right"
+        }
+    ],
+    "pitLane": {
+        "present": false,
+        "side": "Left",
+        "entryU": 0.0,
+        "exitU": 0.0,
+        "laneWidth": 0.0,
+        "speedLimit": 0.0,
+        "limitStartU": 0.0,
+        "limitEndU": 0.0,
+        "boxes": 0,
+        "boxesU0": 0.0,
+        "boxesU1": 0.0
+    }
+}

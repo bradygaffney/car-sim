@@ -1,0 +1,77 @@
+{
+    "id": "RaceGT",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Race GT (V8 RWD, slicks)",
+    "description": "GT-class race car. 1250 kg dry + fuel, 46% front, 5.5 L V8 with 2 x 34 mm restrictors (~410 kW), 6-speed sequential, clutch LSD, race slicks, ~2.7 m^2 downforce, race brakes.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Race GT",
+    "generation": "Mk1",
+    "variant": "5.5 V8 RWD sequential, restricted",
+    "modelYears": "",
+    "vehicleClass": "Race car (GT class)",
+    "ancestor": "",
+    "notes": "Phase 12 race car. Fictional; plausible for a modern GT racing class, not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "RaceGT.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "RaceGT.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "RaceGT.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "RaceGT.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "RaceGT.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "RaceGT.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "RaceGT.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "RaceGT.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "RaceGT.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "RaceGT.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "RaceGT.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "RaceGT.Assists",
+            "version": 1
+        }
+    ]
+}

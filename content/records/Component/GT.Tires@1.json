@@ -1,0 +1,63 @@
+{
+    "id": "GT.Tires",
+    "kind": "Tires",
+    "version": 1,
+    "status": "Published",
+    "title": "GT (RWD V8): Tires",
+    "method": "Original design: chosen to be plausible for the class and checked by the automated tests (TESTING.md).",
+    "notes": "",
+    "values": [
+        {
+            "path": "wheelInertia",
+            "number": 1.350000023841858,
+            "numbers": [],
+            "text": "",
+            "unit": "kg·m²",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "compound",
+            "number": 0.0,
+            "numbers": [],
+            "text": "Performance",
+            "unit": "",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureFront",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "tirePressureRear",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        }
+    ]
+}

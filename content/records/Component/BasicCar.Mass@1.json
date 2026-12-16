@@ -1,0 +1,144 @@
+{
+    "id": "BasicCar.Mass",
+    "kind": "Mass",
+    "version": 1,
+    "status": "Published",
+    "title": "Coupe (BasicCar): Mass",
+    "method": "Original design. Centre of mass z = wheelbase x (front share - 0.5) for the static weight split. Inertia scaled from the coupe: I_pitch, I_yaw ~ m x length^2, I_roll ~ m x width^2.",
+    "notes": "",
+    "values": [
+        {
+            "path": "mass",
+            "number": 1200.0,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "centerOfMass",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                -0.05000000074505806,
+                0.0
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "inertiaTensor",
+            "number": 0.0,
+            "numbers": [
+                1800.0,
+                2000.0,
+                450.0
+            ],
+            "text": "",
+            "unit": "kg·m²",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "fuel.tankCapacity",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "fuel.startFuel",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "fuel.density",
+            "number": 0.7450000047683716,
+            "numbers": [],
+            "text": "",
+            "unit": "kg/L",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "fuel.tankPosition",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "ballastMass",
+            "number": 0.0,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        },
+        {
+            "path": "ballastPosition",
+            "number": 0.0,
+            "numbers": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "text": "",
+            "unit": "m",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": "Phase 12: added with the value that reproduces the earlier model (not modelled on this car)."
+        }
+    ]
+}

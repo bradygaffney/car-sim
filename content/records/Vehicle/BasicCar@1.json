@@ -1,0 +1,77 @@
+{
+    "id": "BasicCar",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Coupe (BasicCar)",
+    "description": "The Phase 1-8 test car. 1200 kg, 50/50, RWD, 1.8 L four, 190 N*m, 5-speed, open diff, touring tires.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Coupe",
+    "generation": "Mk1",
+    "variant": "1.8 RWD manual",
+    "modelYears": "",
+    "vehicleClass": "Road car",
+    "ancestor": "",
+    "notes": "The Phase 1-8 test car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "BasicCar.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "BasicCar.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "BasicCar.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "BasicCar.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "BasicCar.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "BasicCar.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "BasicCar.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "BasicCar.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "BasicCar.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "BasicCar.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "BasicCar.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "BasicCar.Assists",
+            "version": 1
+        }
+    ]
+}

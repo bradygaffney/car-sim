@@ -1,0 +1,10 @@
+{
+    "id": "carsim-gt-cup",
+    "version": 1,
+    "status": "Published",
+    "name": "Car Sim GT Cup",
+    "notes": "Fictional championship (original design).",
+    "seasons": [
+        "carsim-gt-cup-2026"
+    ]
+}

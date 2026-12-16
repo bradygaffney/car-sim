@@ -1,0 +1,10 @@
+{
+    "formatVersion": 1,
+    "vehicles": [
+        "BasicCar",
+        "Hatchback",
+        "Sedan",
+        "GT",
+        "RaceGT"
+    ]
+}

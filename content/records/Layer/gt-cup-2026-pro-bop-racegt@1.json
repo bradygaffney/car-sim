@@ -1,0 +1,42 @@
+{
+    "id": "gt-cup-2026-pro-bop-racegt",
+    "version": 1,
+    "status": "Published",
+    "kind": "BalanceOfPerformance",
+    "title": "GT Cup 2026, Pro class: season BoP for RaceGT",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "RaceGT"
+    ],
+    "values": [
+        {
+            "path": "drivetrain.engine.restrictorDiameter",
+            "number": 33,
+            "numbers": [],
+            "text": "",
+            "unit": "mm",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "BalanceOfPerformance",
+            "notes": "BoP bulletin 1: restrictor 34 → 33 mm."
+        },
+        {
+            "path": "ballastMass",
+            "number": 10,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "BalanceOfPerformance",
+            "notes": "BoP bulletin 1: 10 kg BoP ballast, on top of the minimum mass."
+        }
+    ],
+    "rules": [],
+    "setupAdjustable": []
+}

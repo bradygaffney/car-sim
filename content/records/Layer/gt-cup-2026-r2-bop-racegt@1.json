@@ -1,0 +1,42 @@
+{
+    "id": "gt-cup-2026-r2-bop-racegt",
+    "version": 1,
+    "status": "Published",
+    "kind": "BalanceOfPerformance",
+    "title": "GT Cup 2026, round 2: event BoP for RaceGT",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "RaceGT"
+    ],
+    "values": [
+        {
+            "path": "drivetrain.engine.restrictorDiameter",
+            "number": 32.5,
+            "numbers": [],
+            "text": "",
+            "unit": "mm",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "BalanceOfPerformance",
+            "notes": "Round 2 bulletin: high-speed track, restrictor 32.5 mm."
+        },
+        {
+            "path": "ballastMass",
+            "number": 20,
+            "numbers": [],
+            "text": "",
+            "unit": "kg",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "BalanceOfPerformance",
+            "notes": "Round 2 bulletin: 20 kg BoP ballast."
+        }
+    ],
+    "rules": [],
+    "setupAdjustable": []
+}

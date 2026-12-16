@@ -1,0 +1,29 @@
+{
+    "id": "gt-cup-2026-r2-endurance-fuel",
+    "version": 1,
+    "status": "Published",
+    "kind": "Event",
+    "title": "GT Cup 2026, round 2: endurance race fuel load",
+    "method": "",
+    "notes": "",
+    "appliesTo": [
+        "RaceGT"
+    ],
+    "values": [
+        {
+            "path": "fuel.startFuel",
+            "number": 100,
+            "numbers": [],
+            "text": "",
+            "unit": "L",
+            "source": "carsim-gt-cup-2026-rules",
+            "sourceDate": "2026-12-15",
+            "applies": "Car Sim GT Cup 2026",
+            "confidence": "Verified",
+            "origin": "EventAdjustment",
+            "notes": "Round 2: 60 min race, full tank."
+        }
+    ],
+    "rules": [],
+    "setupAdjustable": []
+}

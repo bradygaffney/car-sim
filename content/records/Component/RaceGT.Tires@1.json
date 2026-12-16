@@ -1,0 +1,63 @@
+{
+    "id": "RaceGT.Tires",
+    "kind": "Tires",
+    "version": 1,
+    "status": "Published",
+    "title": "Race GT (V8 RWD, slicks): Tires",
+    "method": "Original design. Race slick compound (Phase 12); cold pressure set for ~1.9 bar hot.",
+    "notes": "",
+    "values": [
+        {
+            "path": "wheelInertia",
+            "number": 1.600000023841858,
+            "numbers": [],
+            "text": "",
+            "unit": "kg·m²",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "compound",
+            "number": 0.0,
+            "numbers": [],
+            "text": "RaceSlick",
+            "unit": "",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureFront",
+            "number": 1.399999976158142,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureRear",
+            "number": 1.399999976158142,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-15",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}
