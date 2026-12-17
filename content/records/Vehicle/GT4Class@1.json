@@ -1,0 +1,77 @@
+{
+    "id": "GT4Class",
+    "version": 1,
+    "status": "Published",
+    "displayName": "GT4-class racer (6-cyl RWD)",
+    "description": "GT4-class race car, original design. 1480 kg with driver + fuel, 48% front, 3.8 L straight-six (~330 kW), 6-speed sequential, clutch LSD, race slicks, small wing (~0.95 m^2 downforce area).",
+    "manufacturer": "Car Sim (original design)",
+    "model": "GT4-class racer",
+    "generation": "Mk1",
+    "variant": "",
+    "modelYears": "",
+    "vehicleClass": "Race car (GT4 class)",
+    "ancestor": "",
+    "notes": "Phase 18c race car. Fictional; plausible for its racing class (public class figures), not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "GT4Class.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "GT4Class.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "GT4Class.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "GT4Class.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "GT4Class.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "GT4Class.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "GT4Class.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "GT4Class.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "GT4Class.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "GT4Class.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "GT4Class.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "GT4Class.Assists",
+            "version": 1
+        }
+    ]
+}

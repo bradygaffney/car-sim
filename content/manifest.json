@@ -1,6 +1,6 @@
 {
     "formatVersion": 1,
-    "published": "2026-12-16T17:26:08Z",
+    "published": "2026-12-17T01:19:46Z",
     "publisher": "Car Sim project",
     "records": [
         {
@@ -135,6 +135,126 @@
         },
         {
             "kind": "Component",
+            "id": "FormulaCar.Aerodynamics",
+            "version": 1,
+            "status": "Published",
+            "hash": "22614d892c9e1f257508c42a308cf3219d05d742c84d1a177ab51baefd76b204",
+            "size": 5887,
+            "location": "records/Component/FormulaCar.Aerodynamics@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Assists",
+            "version": 1,
+            "status": "Published",
+            "hash": "2d23d7e3f3898f06e54384436123368e7d2b2c204bf96ab0528927ae4cbfd693",
+            "size": 13290,
+            "location": "records/Component/FormulaCar.Assists@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Brakes",
+            "version": 1,
+            "status": "Published",
+            "hash": "3a03cdb06cbe9c5131eccf970c18f02ee3b4979e6dfdbe0efaaf75a3991077c3",
+            "size": 5902,
+            "location": "records/Component/FormulaCar.Brakes@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Differential",
+            "version": 1,
+            "status": "Published",
+            "hash": "a7dbcda384ed7aba74f9236b0c4adecda0710312f3a1420277a5c4aec1533d8c",
+            "size": 4378,
+            "location": "records/Component/FormulaCar.Differential@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Dimensions",
+            "version": 1,
+            "status": "Published",
+            "hash": "d61bda4db8e8b47da965603f18eb8cf0cb3308bd8cf3c3c23d1fd36490c2cee9",
+            "size": 2202,
+            "location": "records/Component/FormulaCar.Dimensions@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Engine",
+            "version": 1,
+            "status": "Published",
+            "hash": "2a9a7db23a852cd492d6aefe72fb5b0d05b5b8eaa0e2b4337d836f3a46c50645",
+            "size": 10914,
+            "location": "records/Component/FormulaCar.Engine@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Mass",
+            "version": 1,
+            "status": "Published",
+            "hash": "f9a7c44851052a12fb49ef9896846f465ad908928ae0343fa891d61405228745",
+            "size": 4248,
+            "location": "records/Component/FormulaCar.Mass@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Steering",
+            "version": 1,
+            "status": "Published",
+            "hash": "d79dec1b87609fb5eeb1fa155314ffdf3db7e83b2176d2ebb551679293aaa2f0",
+            "size": 1836,
+            "location": "records/Component/FormulaCar.Steering@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Suspension",
+            "version": 1,
+            "status": "Published",
+            "hash": "48e3e7aca3520a5e3d52f94353767d0e3e929d3d9955b2ef7be94d0392568a34",
+            "size": 12199,
+            "location": "records/Component/FormulaCar.Suspension@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Tires",
+            "version": 1,
+            "status": "Published",
+            "hash": "de2a46c308961f20f07d753b81258b53f030f2fa9b39791c64eca75b61d95f79",
+            "size": 1810,
+            "location": "records/Component/FormulaCar.Tires@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Transmission",
+            "version": 1,
+            "status": "Published",
+            "hash": "8f3fb7f5eab52dc487456bfce3265aaa4c765b1762116a4b96407cf316c477f9",
+            "size": 11450,
+            "location": "records/Component/FormulaCar.Transmission@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "FormulaCar.Visual",
+            "version": 1,
+            "status": "Published",
+            "hash": "62c9004b3ce9e51814c0032bd0fadedb0c4cf1b844ed43ab584d64f558906dcc",
+            "size": 1717,
+            "location": "records/Component/FormulaCar.Visual@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
             "id": "GT.Aerodynamics",
             "version": 1,
             "status": "Published",
@@ -255,6 +375,246 @@
         },
         {
             "kind": "Component",
+            "id": "GT3Class.Aerodynamics",
+            "version": 1,
+            "status": "Published",
+            "hash": "1127296227c9681fb4e07ebce855a428beb4f2f3dca946fc0b85626d6d631429",
+            "size": 5888,
+            "location": "records/Component/GT3Class.Aerodynamics@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Assists",
+            "version": 1,
+            "status": "Published",
+            "hash": "ad005943c9d1facea36e56b72572f071dc45c2517f843b11e1fa3ddf02260cbc",
+            "size": 13292,
+            "location": "records/Component/GT3Class.Assists@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Brakes",
+            "version": 1,
+            "status": "Published",
+            "hash": "0e1f5818dd9022c08bc6f5df4e1de57d754b75601f4b8b6e1a2cbc817bc05db8",
+            "size": 5903,
+            "location": "records/Component/GT3Class.Brakes@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Differential",
+            "version": 1,
+            "status": "Published",
+            "hash": "5269b39129e7373c05525213f0378f0384dbadaad7f0d9485aa7f28b68c03f84",
+            "size": 4380,
+            "location": "records/Component/GT3Class.Differential@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Dimensions",
+            "version": 1,
+            "status": "Published",
+            "hash": "580cbab01966d3b9885a545369430a0dbf2151ea48ccf0674972c4a9191fd254",
+            "size": 2204,
+            "location": "records/Component/GT3Class.Dimensions@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Engine",
+            "version": 1,
+            "status": "Published",
+            "hash": "b1936acfbe60196e1d044389302e1912e0b3f2824bd10c598f1037eca7b50ec1",
+            "size": 10635,
+            "location": "records/Component/GT3Class.Engine@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Mass",
+            "version": 1,
+            "status": "Published",
+            "hash": "84efebb6f7eb66c45b217e63f9c8c09d5cdda2e1cb627f3f073bcb1bcc0a03ff",
+            "size": 4253,
+            "location": "records/Component/GT3Class.Mass@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Steering",
+            "version": 1,
+            "status": "Published",
+            "hash": "72d07d4ef5f3c52006b72279ea051844ab09b00bfd33dc45d771137695afaadb",
+            "size": 1839,
+            "location": "records/Component/GT3Class.Steering@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Suspension",
+            "version": 1,
+            "status": "Published",
+            "hash": "b610e6225dfdcbbb5c525c42471345cacd644e84a8b771544a4e523da19a7002",
+            "size": 12231,
+            "location": "records/Component/GT3Class.Suspension@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Tires",
+            "version": 1,
+            "status": "Published",
+            "hash": "13ba66fc1568c365de026ef665d475ba2e39b914b9c9367964ad1d2e542d390d",
+            "size": 1812,
+            "location": "records/Component/GT3Class.Tires@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Transmission",
+            "version": 1,
+            "status": "Published",
+            "hash": "9e4b79711e32d1d29c2782080fd5fa9008603d196a476276f943bac838396a4e",
+            "size": 11455,
+            "location": "records/Component/GT3Class.Transmission@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT3Class.Visual",
+            "version": 1,
+            "status": "Published",
+            "hash": "75a7c5402d8357223187bcd9e9316ccd9ff0fee2ccf2d5e32ac3aa9e89f61da6",
+            "size": 1710,
+            "location": "records/Component/GT3Class.Visual@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Aerodynamics",
+            "version": 1,
+            "status": "Published",
+            "hash": "70362c9dabcca3ccc4020da56eb901fcaf733d3e34521eeb59e0099937e5e327",
+            "size": 5889,
+            "location": "records/Component/GT4Class.Aerodynamics@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Assists",
+            "version": 1,
+            "status": "Published",
+            "hash": "751a2c0af820237438d34aa98714e877a36ce5dd8f31e88d01bab0f4c6ef5f7b",
+            "size": 13292,
+            "location": "records/Component/GT4Class.Assists@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Brakes",
+            "version": 1,
+            "status": "Published",
+            "hash": "ae7afeb078988c866ac257ad5877933f96a6420deaf18aae30ddf451722631b4",
+            "size": 5903,
+            "location": "records/Component/GT4Class.Brakes@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Differential",
+            "version": 1,
+            "status": "Published",
+            "hash": "d422e2f18068f8c95c6f31113f5c0fa07d388eeb00cb748fda868f15cb72de9a",
+            "size": 4381,
+            "location": "records/Component/GT4Class.Differential@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Dimensions",
+            "version": 1,
+            "status": "Published",
+            "hash": "bc1d4b595fd8e0793310ef772f9105a5653f365af23ec3d63b8ccccc6dcc3d94",
+            "size": 2204,
+            "location": "records/Component/GT4Class.Dimensions@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Engine",
+            "version": 1,
+            "status": "Published",
+            "hash": "9bc3b79463a3d33fdcbf5a47d94bb3397f77f877afabeff4bad6be6f0b2f3e4a",
+            "size": 10588,
+            "location": "records/Component/GT4Class.Engine@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Mass",
+            "version": 1,
+            "status": "Published",
+            "hash": "ee4571c18f919e50610b9f313b6113087046eba298a1460bbcf379291d9189bf",
+            "size": 4252,
+            "location": "records/Component/GT4Class.Mass@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Steering",
+            "version": 1,
+            "status": "Published",
+            "hash": "a822488d78689399742c27ef79968721a08134d9f0f04b079a88ead360db490c",
+            "size": 1839,
+            "location": "records/Component/GT4Class.Steering@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Suspension",
+            "version": 1,
+            "status": "Published",
+            "hash": "3f6fd4c3b2b734f73b1fd707c8b8d36c0a035ea392964f646496ffd9898ccea3",
+            "size": 12228,
+            "location": "records/Component/GT4Class.Suspension@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Tires",
+            "version": 1,
+            "status": "Published",
+            "hash": "374db550cbe15adb7f0242dcf6cf2f38e06d43778bf31a02ac7a97448c89a1b1",
+            "size": 1812,
+            "location": "records/Component/GT4Class.Tires@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Transmission",
+            "version": 1,
+            "status": "Published",
+            "hash": "a6af0be46cd883d3513815ad4b7ef2f2a8dba58945546676a0357a9023887361",
+            "size": 11454,
+            "location": "records/Component/GT4Class.Transmission@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "GT4Class.Visual",
+            "version": 1,
+            "status": "Published",
+            "hash": "a390bfb3eaa2123af02cde39337c148fdf2a4bbcde5cf3927019101ecda62c0f",
+            "size": 1716,
+            "location": "records/Component/GT4Class.Visual@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
             "id": "Hatchback.Aerodynamics",
             "version": 1,
             "status": "Published",
@@ -371,6 +731,126 @@
             "hash": "5bc5df1cbd0700561b90bf383086e7a89113563b297df8ed7719a1d753fc93b2",
             "size": 1314,
             "location": "records/Component/Hatchback.Visual@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Aerodynamics",
+            "version": 1,
+            "status": "Published",
+            "hash": "acf4b74fa297efb2355bf6a82b102dec44e331f11eace234fdfb56bec43f3a1a",
+            "size": 5898,
+            "location": "records/Component/Prototype.Aerodynamics@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Assists",
+            "version": 1,
+            "status": "Published",
+            "hash": "a48009b18e5d8c6cb6b6fd36a4780b80170fc940ae167edae6fa53b1179c9fd0",
+            "size": 13301,
+            "location": "records/Component/Prototype.Assists@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Brakes",
+            "version": 1,
+            "status": "Published",
+            "hash": "5cf7ead2094eb070b2c11b80118e93f2e231f136c30b3a77ecc0541f129d0ab2",
+            "size": 5911,
+            "location": "records/Component/Prototype.Brakes@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Differential",
+            "version": 1,
+            "status": "Published",
+            "hash": "4d4febccdd31016d4b11c2840e815338117fa4edfc2d942fcc3d9e788dedc8ca",
+            "size": 4389,
+            "location": "records/Component/Prototype.Differential@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Dimensions",
+            "version": 1,
+            "status": "Published",
+            "hash": "eb06ce56620fff2017a450598c323f518c3887f5dc9eae760089375e254d52a3",
+            "size": 2212,
+            "location": "records/Component/Prototype.Dimensions@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Engine",
+            "version": 1,
+            "status": "Published",
+            "hash": "9d018ce97f83867efbae8d63402f92f903d7ae0b24157ca6b6bf96c026fcf11b",
+            "size": 10645,
+            "location": "records/Component/Prototype.Engine@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Mass",
+            "version": 1,
+            "status": "Published",
+            "hash": "e3446bc6a8fed5485b7d1a4b48ad108dc1c3c571ed8b724c5201cb509ecd9d9e",
+            "size": 4258,
+            "location": "records/Component/Prototype.Mass@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Steering",
+            "version": 1,
+            "status": "Published",
+            "hash": "fa687e45c0d8f61f5017991894217a213e33b820b23a36aed6ce87f863f4f229",
+            "size": 1848,
+            "location": "records/Component/Prototype.Steering@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Suspension",
+            "version": 1,
+            "status": "Published",
+            "hash": "c77139383af766284b6939cfd1b7205850c20380aa36fd1f3e963d0e8a5c6eb5",
+            "size": 12209,
+            "location": "records/Component/Prototype.Suspension@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Tires",
+            "version": 1,
+            "status": "Published",
+            "hash": "30d89bc7a86625543aa837a0ec11d0e54ab2df46c79a587d893a0e8b3ac511d2",
+            "size": 1821,
+            "location": "records/Component/Prototype.Tires@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Transmission",
+            "version": 1,
+            "status": "Published",
+            "hash": "825d968e32cd80e3b34debd55877513c8bdcc747f7a793ec66865c6931b7985c",
+            "size": 11461,
+            "location": "records/Component/Prototype.Transmission@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "Prototype.Visual",
+            "version": 1,
+            "status": "Published",
+            "hash": "9c88eb3b753e83d4e1e17b078e195f85748751d29475855abc31bb4df1ecec31",
+            "size": 1728,
+            "location": "records/Component/Prototype.Visual@1.json",
             "current": true
         },
         {
@@ -614,6 +1094,126 @@
             "current": true
         },
         {
+            "kind": "Component",
+            "id": "TouringCar.Aerodynamics",
+            "version": 1,
+            "status": "Published",
+            "hash": "b01a784f055ac3f6bc6dbdaf3dd43fd559b800aa223187e36a00157c3049db01",
+            "size": 5887,
+            "location": "records/Component/TouringCar.Aerodynamics@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Assists",
+            "version": 1,
+            "status": "Published",
+            "hash": "69b282b69ff8a57423024e1ea4e3f014d4773cc3a4391846cdf094cefb4c1eea",
+            "size": 13290,
+            "location": "records/Component/TouringCar.Assists@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Brakes",
+            "version": 1,
+            "status": "Published",
+            "hash": "fe076f77f9959b99fe2c8ac3c4190ba92ff33c8abf21e42ed6959344baeb59b8",
+            "size": 5900,
+            "location": "records/Component/TouringCar.Brakes@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Differential",
+            "version": 1,
+            "status": "Published",
+            "hash": "201a4949dc382004833b953da000313b74d795e1a54a213889a4b4e38bb84cb5",
+            "size": 4379,
+            "location": "records/Component/TouringCar.Differential@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Dimensions",
+            "version": 1,
+            "status": "Published",
+            "hash": "f865f25f104a7be1c1db252be11f09c31872ba2e70f4c5501ae85d8d3987b89e",
+            "size": 2202,
+            "location": "records/Component/TouringCar.Dimensions@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Engine",
+            "version": 1,
+            "status": "Published",
+            "hash": "878791c45f135579c4d2529514a4189d58be4f13d77857d1e351a5ee529475a6",
+            "size": 10844,
+            "location": "records/Component/TouringCar.Engine@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Mass",
+            "version": 1,
+            "status": "Published",
+            "hash": "d78d91a863e28e232eb5e883eeacdff9dc2041365e44a599150d5992c24b1a55",
+            "size": 4249,
+            "location": "records/Component/TouringCar.Mass@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Steering",
+            "version": 1,
+            "status": "Published",
+            "hash": "2fee2d4e02d4e12f02e3080616f52aef5d61223d49005b2acd28fb6caa040256",
+            "size": 1837,
+            "location": "records/Component/TouringCar.Steering@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Suspension",
+            "version": 1,
+            "status": "Published",
+            "hash": "10ede78bacea0a8a488e805933fb25a59c6f66415775ea0c65b805fb4b197eb6",
+            "size": 12226,
+            "location": "records/Component/TouringCar.Suspension@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Tires",
+            "version": 1,
+            "status": "Published",
+            "hash": "6d5fb6bfd918bc933b899d0d4a91772cd9b4f273de5fee60a4ad862a3908c12e",
+            "size": 1810,
+            "location": "records/Component/TouringCar.Tires@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Transmission",
+            "version": 1,
+            "status": "Published",
+            "hash": "8bedde9a88af3b92d88fad23d4d0e4f583e1fe320a71147b5e6751337c9f1705",
+            "size": 11450,
+            "location": "records/Component/TouringCar.Transmission@1.json",
+            "current": true
+        },
+        {
+            "kind": "Component",
+            "id": "TouringCar.Visual",
+            "version": 1,
+            "status": "Published",
+            "hash": "1753b6aa9f8a7c1ef0f50589880928dd4a168e6facacab6ac6e8476f8e0a7353",
+            "size": 1716,
+            "location": "records/Component/TouringCar.Visual@1.json",
+            "current": true
+        },
+        {
             "kind": "Index",
             "id": "catalog",
             "version": 1,
@@ -621,6 +1221,16 @@
             "hash": "46ae83a7ebe2355593225690ed980e03306629222569a8b6906790e2991f8a2c",
             "size": 141,
             "location": "records/Index/catalog@1.json",
+            "current": false
+        },
+        {
+            "kind": "Index",
+            "id": "catalog",
+            "version": 2,
+            "status": "",
+            "hash": "61f5a1a0acb411e2ea77f91657dd9dd765ce70170c37a4417c7a40a8ac5193f4",
+            "size": 245,
+            "location": "records/Index/catalog@2.json",
             "current": true
         },
         {
@@ -755,6 +1365,36 @@
         },
         {
             "kind": "Track",
+            "id": "carsim-gp-circuit-2026",
+            "version": 1,
+            "status": "Published",
+            "hash": "2c669ae076a2dc0ac06db047ed36c51a91b4862fd8d1ac3c46c726c58bd6316e",
+            "size": 44003,
+            "location": "records/Track/carsim-gp-circuit-2026@1.json",
+            "current": true
+        },
+        {
+            "kind": "Track",
+            "id": "carsim-harbour-street-2026",
+            "version": 1,
+            "status": "Published",
+            "hash": "76f08295cd4f05af5f0b56da8741d3e16d3e5306f7315aeb1591067c8d5285e8",
+            "size": 33068,
+            "location": "records/Track/carsim-harbour-street-2026@1.json",
+            "current": true
+        },
+        {
+            "kind": "Track",
+            "id": "carsim-speedway-2026",
+            "version": 1,
+            "status": "Published",
+            "hash": "56dd670afaa0548f8a38a102d0e148277aa48cae67d09c7b34b519be9db1b53a",
+            "size": 15426,
+            "location": "records/Track/carsim-speedway-2026@1.json",
+            "current": true
+        },
+        {
+            "kind": "Track",
             "id": "carsim-test-circuit-2024",
             "version": 1,
             "status": "Published",
@@ -774,6 +1414,16 @@
             "current": true
         },
         {
+            "kind": "Track",
+            "id": "carsim-valley-ring-2026",
+            "version": 1,
+            "status": "Published",
+            "hash": "c341b15c87da8c7e32dce98c216b289e63454a2f71725e406a784e645957b392",
+            "size": 30627,
+            "location": "records/Track/carsim-valley-ring-2026@1.json",
+            "current": true
+        },
+        {
             "kind": "Vehicle",
             "id": "BasicCar",
             "version": 1,
@@ -781,6 +1431,36 @@
             "hash": "2484d583a7d47ada134e6e350b7a822d77edd2b4db5e156d1bd8e8694f2ee939",
             "size": 1909,
             "location": "records/Vehicle/BasicCar@1.json",
+            "current": true
+        },
+        {
+            "kind": "Vehicle",
+            "id": "FormulaCar",
+            "version": 1,
+            "status": "Published",
+            "hash": "bdd404ae62f9da2f332564318284a3cdea528fcc5887cbce4d493f13b369dca2",
+            "size": 2160,
+            "location": "records/Vehicle/FormulaCar@1.json",
+            "current": true
+        },
+        {
+            "kind": "Vehicle",
+            "id": "GT3Class",
+            "version": 1,
+            "status": "Published",
+            "hash": "965bc54be955ed6526e3e3822eefc0d008109042b677748ff358b6e65eeccde6",
+            "size": 2110,
+            "location": "records/Vehicle/GT3Class@1.json",
+            "current": true
+        },
+        {
+            "kind": "Vehicle",
+            "id": "GT4Class",
+            "version": 1,
+            "status": "Published",
+            "hash": "783acfbdb789b080ee8e9d57248d5fcb73e72dc142312fba3fb03e0b693d42e7",
+            "size": 2108,
+            "location": "records/Vehicle/GT4Class@1.json",
             "current": true
         },
         {
@@ -805,6 +1485,16 @@
         },
         {
             "kind": "Vehicle",
+            "id": "Prototype",
+            "version": 1,
+            "status": "Published",
+            "hash": "b3dfa0f1ebd28a4ad01f12b0365b81eff9da49b90ef9513538d4819c8351e13d",
+            "size": 2179,
+            "location": "records/Vehicle/Prototype@1.json",
+            "current": true
+        },
+        {
+            "kind": "Vehicle",
             "id": "RaceGT",
             "version": 1,
             "status": "Published",
@@ -821,6 +1511,16 @@
             "hash": "170e4e2ec98bf586dcafa09bc0615b1b81dc5f555211ef574027191c29d9d2de",
             "size": 1929,
             "location": "records/Vehicle/Sedan@1.json",
+            "current": true
+        },
+        {
+            "kind": "Vehicle",
+            "id": "TouringCar",
+            "version": 1,
+            "status": "Published",
+            "hash": "ba0f835b408a6abf2bee94dc5459e51b9d066686ddb0ec041042f160f3bba613",
+            "size": 2173,
+            "location": "records/Vehicle/TouringCar@1.json",
             "current": true
         }
     ],

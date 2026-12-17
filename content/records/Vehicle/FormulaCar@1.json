@@ -1,0 +1,77 @@
+{
+    "id": "FormulaCar",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Formula car (V6 turbo, open wheels)",
+    "description": "Open-wheel single-seater of the junior-formula kind, original design. 760 kg with driver + fuel, 44% front, 3.4 L turbo V6 (~455 kW), 6-speed sequential, front and rear wings (~4.4 m^2 downforce area), halo.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Formula car",
+    "generation": "Mk1",
+    "variant": "",
+    "modelYears": "",
+    "vehicleClass": "Race car (single-seater)",
+    "ancestor": "",
+    "notes": "Phase 18c race car. Fictional; plausible for its racing class (public class figures), not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "FormulaCar.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "FormulaCar.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "FormulaCar.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "FormulaCar.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "FormulaCar.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "FormulaCar.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "FormulaCar.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "FormulaCar.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "FormulaCar.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "FormulaCar.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "FormulaCar.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "FormulaCar.Assists",
+            "version": 1
+        }
+    ]
+}

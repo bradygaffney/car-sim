@@ -1,0 +1,15 @@
+{
+    "formatVersion": 1,
+    "vehicles": [
+        "BasicCar",
+        "Hatchback",
+        "Sedan",
+        "GT",
+        "RaceGT",
+        "GT3Class",
+        "GT4Class",
+        "Prototype",
+        "TouringCar",
+        "FormulaCar"
+    ]
+}

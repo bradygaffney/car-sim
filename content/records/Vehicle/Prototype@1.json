@@ -1,0 +1,77 @@
+{
+    "id": "Prototype",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Le Mans-style prototype (V8, closed cockpit)",
+    "description": "Closed-cockpit sports prototype in the style of endurance racing's top classes, original design. 980 kg with driver + fuel, 45% front, 4.2 L V8 behind the driver (~450 kW), 6-speed sequential, ~4 m^2 downforce area.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Le Mans-style prototype",
+    "generation": "Mk1",
+    "variant": "",
+    "modelYears": "",
+    "vehicleClass": "Race car (sports prototype)",
+    "ancestor": "",
+    "notes": "Phase 18c race car. Fictional; plausible for its racing class (public class figures), not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "Prototype.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "Prototype.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "Prototype.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "Prototype.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "Prototype.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "Prototype.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "Prototype.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "Prototype.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "Prototype.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "Prototype.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "Prototype.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "Prototype.Assists",
+            "version": 1
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "id": "FormulaCar.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "Formula car: Visual",
+    "method": "Original design. Body style picks the class's procedural body (Visuals/RaceBodyFactory); body scale sets the collision box to the car's length 5.2 m and width 1.85 m (the box is 1.7 x 0.6 x 4.2 m at scale 1).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.05,
+                0.55,
+                0.3,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                1.0882,
+                0.75,
+                1.2381
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyStyle",
+            "number": 0.0,
+            "numbers": [],
+            "text": "Formula",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

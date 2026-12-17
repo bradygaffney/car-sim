@@ -1,0 +1,77 @@
+{
+    "id": "GT3Class",
+    "version": 1,
+    "status": "Published",
+    "displayName": "GT3-class racer (V8 RWD, slicks)",
+    "description": "GT3-class race car, original design. 1330 kg with driver (dry) + fuel, 47% front, 6.0 L V8 (~430 kW), 6-speed sequential, clutch LSD, race slicks, ~3.1 m^2 downforce area, big rear wing.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "GT3-class racer",
+    "generation": "Mk1",
+    "variant": "",
+    "modelYears": "",
+    "vehicleClass": "Race car (GT3 class)",
+    "ancestor": "",
+    "notes": "Phase 18c race car. Fictional; plausible for its racing class (public class figures), not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "GT3Class.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "GT3Class.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "GT3Class.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "GT3Class.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "GT3Class.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "GT3Class.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "GT3Class.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "GT3Class.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "GT3Class.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "GT3Class.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "GT3Class.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "GT3Class.Assists",
+            "version": 1
+        }
+    ]
+}

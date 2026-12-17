@@ -1,0 +1,59 @@
+{
+    "id": "GT3Class.Visual",
+    "kind": "Visual",
+    "version": 1,
+    "status": "Published",
+    "title": "GT3-class racer: Visual",
+    "method": "Original design. Body style picks the class's procedural body (Visuals/RaceBodyFactory); body scale sets the collision box to the car's length 4.6 m and width 2.04 m (the box is 1.7 x 0.6 x 4.2 m at scale 1).",
+    "notes": "",
+    "values": [
+        {
+            "path": "paintColor",
+            "number": 0.0,
+            "numbers": [
+                0.06,
+                0.2,
+                0.62,
+                1.0
+            ],
+            "text": "",
+            "unit": "rgba",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyScale",
+            "number": 0.0,
+            "numbers": [
+                1.2,
+                0.8,
+                1.0952
+            ],
+            "text": "",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "bodyStyle",
+            "number": 0.0,
+            "numbers": [],
+            "text": "GT",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

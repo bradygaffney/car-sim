@@ -1,0 +1,63 @@
+{
+    "id": "FormulaCar.Tires",
+    "kind": "Tires",
+    "version": 1,
+    "status": "Published",
+    "title": "Formula car: Tires",
+    "method": "Original design. Race slick compound (Phase 12); cold pressure set for ~1.9 bar hot.",
+    "notes": "",
+    "values": [
+        {
+            "path": "wheelInertia",
+            "number": 1.2,
+            "numbers": [],
+            "text": "",
+            "unit": "kg·m²",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "compound",
+            "number": 0.0,
+            "numbers": [],
+            "text": "RaceSlick",
+            "unit": "1",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureFront",
+            "number": 1.4,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        },
+        {
+            "path": "tirePressureRear",
+            "number": 1.4,
+            "numbers": [],
+            "text": "",
+            "unit": "bar",
+            "source": "carsim-original-design",
+            "sourceDate": "2026-12-16",
+            "applies": "",
+            "confidence": "Estimated",
+            "origin": "OriginalDesign",
+            "notes": ""
+        }
+    ]
+}

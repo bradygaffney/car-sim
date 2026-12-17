@@ -1,0 +1,77 @@
+{
+    "id": "TouringCar",
+    "version": 1,
+    "status": "Published",
+    "displayName": "Touring car (2.0 turbo FWD, sequential)",
+    "description": "Front-wheel-drive touring car based on an original four-door body, original design. 1300 kg with driver + fuel, 60% front, 2.0 L turbo four (~255 kW), 6-speed sequential, front clutch LSD, race slicks, small boot wing.",
+    "manufacturer": "Car Sim (original design)",
+    "model": "Touring car",
+    "generation": "Mk1",
+    "variant": "",
+    "modelYears": "",
+    "vehicleClass": "Race car (touring car)",
+    "ancestor": "",
+    "notes": "Phase 18c race car. Fictional; plausible for its racing class (public class figures), not the data of any real car.",
+    "components": [
+        {
+            "kind": "Visual",
+            "id": "TouringCar.Visual",
+            "version": 1
+        },
+        {
+            "kind": "Mass",
+            "id": "TouringCar.Mass",
+            "version": 1
+        },
+        {
+            "kind": "Aerodynamics",
+            "id": "TouringCar.Aerodynamics",
+            "version": 1
+        },
+        {
+            "kind": "Dimensions",
+            "id": "TouringCar.Dimensions",
+            "version": 1
+        },
+        {
+            "kind": "Tires",
+            "id": "TouringCar.Tires",
+            "version": 1
+        },
+        {
+            "kind": "Suspension",
+            "id": "TouringCar.Suspension",
+            "version": 1
+        },
+        {
+            "kind": "Engine",
+            "id": "TouringCar.Engine",
+            "version": 1
+        },
+        {
+            "kind": "Transmission",
+            "id": "TouringCar.Transmission",
+            "version": 1
+        },
+        {
+            "kind": "Differential",
+            "id": "TouringCar.Differential",
+            "version": 1
+        },
+        {
+            "kind": "Brakes",
+            "id": "TouringCar.Brakes",
+            "version": 1
+        },
+        {
+            "kind": "Steering",
+            "id": "TouringCar.Steering",
+            "version": 1
+        },
+        {
+            "kind": "Assists",
+            "id": "TouringCar.Assists",
+            "version": 1
+        }
+    ]
+}
