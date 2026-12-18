@@ -57,12 +57,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/0041dd72763b674108eda35a0a5794f7.loader.js";
+      var loaderUrl = buildUrl + "/a80d694898e110cf99de6f5f6a66b9ae.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/65fc313b20f0c9b91aca82d2ddd2f9a1.data.unityweb",
+        dataUrl: buildUrl + "/6fe0fca193e500020d7de504cef598f7.data.unityweb",
         frameworkUrl: buildUrl + "/669416e10224359d2473addf2592eeb9.framework.js.unityweb",
-        codeUrl: buildUrl + "/29bed75db410b0e758f7c127a1ba732e.wasm.unityweb",
+        codeUrl: buildUrl + "/e4116fd04179b127517bc06bf8ff20f8.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -110,7 +110,7 @@
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        config.devicePixelRatio = 1;   // Car Sim: one pixel per CSS pixel (speed)
 
 
       } else {
